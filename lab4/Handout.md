@@ -1,4 +1,4 @@
-# ROS2 Laboratory 5 – Robot Control in Simulation (MuJoCo)
+# ROS2 Laboratory 4 – Robot Control in Simulation (MuJoCo)
 
 In the previous lab we interfaced ROS2 with **real sensors** (USB camera, LiDAR) and learned how to capture, visualize, and process real-world data.
 Up to now, our ROS2 work has focused mainly on **communication**, **parameters**, **launch files**, and **sensing**.
@@ -14,10 +14,10 @@ Although these scripts are *not* ROS2 nodes, they build directly on the motion c
 
 # Explore the KUKA Robot Model
 
-Navigate to the `lab5` directory:
+Navigate to the `lab4` directory:
 
 ```
-cd lab5
+cd lab4
 ```
 
 This lab contains several important files:
