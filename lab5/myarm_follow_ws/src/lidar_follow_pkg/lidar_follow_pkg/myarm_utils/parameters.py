@@ -28,9 +28,9 @@ B7 = np.array([0., 0., 1., 0., 0.008, 0.])
 screws["body"] = [B1, B2, B3, B4, B5, B6, B7]
 
 # T_space->body or T_base->endeffector
-Tsb = np.array([[1.0, 0.0, 0.0, 0.008],
+Tsb = np.array([[1.0, 0.0, 0.0, 0.0],
                 [0.0, 1.0, 0.0, 0.0],
-                [0.0, 0.0, 1.0, 0.5538],
+                [0.0, 0.0, 1.0, 0.4788],
                 [0.0, 0.0, 0.0, 1.0]])
 
 # joints types and q limits

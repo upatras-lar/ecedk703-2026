@@ -40,12 +40,12 @@ def generate_launch_description():
     return LaunchDescription([
 
         DeclareLaunchArgument('channel_type', default_value = channel_type, description = 'Specifying channel type of lidar'),
-        DeclareLaunchArgument('serial_port', default_value = serial_port, description = 'Specifying usb port to connected lidar'),
-        DeclareLaunchArgument('serial_baudrate', default_value = serial_baudrate, description = 'Specifying usb port baudrate to connected lidar'),
+        DeclareLaunchArgument('serial_port', default_value = serial_port, description='Specifying usb port to connected lidar'),
+        DeclareLaunchArgument('serial_baudrate', default_value = serial_baudrate, description='Specifying usb port baudrate to connected lidar'),
         DeclareLaunchArgument('frame_id', default_value = frame_id, description = 'Specifying frame_id of lidar'),
         DeclareLaunchArgument('inverted', default_value = inverted, description = 'Specifying whether or not to invert scan data'),
-        DeclareLaunchArgument('angle_compensate', default_value = angle_compensate, description = 'Specifying whether or not to enable angle_compensate of scan data'),
-        DeclareLaunchArgument('scan_mode', default_value = scan_mode, description = 'Specifying scan mode of lidar'),
+        DeclareLaunchArgument('angle_compensate', default_value=angle_compensate, description = 'Specifying whether or not to enable angle_compensate of scan data'),
+        DeclareLaunchArgument('scan_mode', default_value=scan_mode, description='Specifying scan mode of lidar'),
 
         Node(
             package = 'rplidar_ros',

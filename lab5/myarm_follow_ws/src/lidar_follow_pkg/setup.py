@@ -20,10 +20,10 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='lampros',
-    maintainer_email='prilampros@gmail.com',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    maintainer='Grog Strongjaw',
+    maintainer_email='grogstrongjaw@vm.com',
+    description='This is the final lab!',
+    license='Yep, here is my licence',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
